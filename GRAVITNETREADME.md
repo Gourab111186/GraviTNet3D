@@ -27,7 +27,7 @@ Three progressively enhanced models enable systematic investigation of the contr
 
 <!-- Upload architecture.png to the repository root. This is the only research figure used in this README. -->
 <p align="center">
-  <img src="architecture.png" alt="GraviTNet3D_architecture" width="100%">
+  <img src="https://github.com/Gourab111186/GraviTNet3D/blob/main/GraviTNet3D_architecture.png" alt="GraviTNet3D_architecture" width="100%">
 </p>
 <p align="center">
   <em>Figure 1. Overview of the proposed GraviTNet-3D framework for physics-aware 3D gravity inversion.</em>
